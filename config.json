@@ -1,5 +1,5 @@
 {
-  "server_url": "https://web-production-770b0240.up.railway.app",
+  "server_url": "socialpay-production-099e6ea3.up.railway.app",
   "gateway_url": "https://REPLACE-WITH-YOUR-WORKER.workers.dev",
   "version": 2,
   "updated_at": "2026-11-21"
