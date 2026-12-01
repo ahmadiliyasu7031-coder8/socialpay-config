@@ -1,14 +1,7 @@
 
 {
-  # Main SocialPay server
   "server_url": "https://socialpay-production-099e6ea3.up.railway.app",
-
-  # Gateway server
   "gateway_url": "https://socialpay-production-099e6ea3.up.railway.app",
-
-  # Configuration version
-  "version": 2,
-
-  # Last update date
+  "version": 4,
   "updated_at": "2026-12-01"
 }
